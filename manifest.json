@@ -1,0 +1,32 @@
+{
+  "id": "./app.html",
+  "name": "Yojan Studio Videoto",
+  "short_name": "Videoto",
+  "description": "Yojan Studio Videoto — Automated 3:4 vertical video studio with quotes, clips, audio, and offline rendering.",
+  "start_url": "./app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f1a",
+  "theme_color": "#0b0f1a",
+  "icons": [
+    {
+      "src": "./192icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./512icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./512icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
